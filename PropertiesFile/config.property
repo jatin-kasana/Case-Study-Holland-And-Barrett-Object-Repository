@@ -1,0 +1,9 @@
+ChromeDriver = .\\ChromeBrowserJars\\chromedriver.exe
+FirefoxDriver = .\\EdgeBrowserJars\\msedgedriver.exe
+EdgeDriver = .\\ObjectRepository_03\\FirefoxBrowserJars\\geckodriver.exe
+
+baseUrl= https://auth.hollandandbarrett.com/u/login?
+Uname= username
+Psd = password
+SignIn=//button[normalize-space()='Sign In']
+ExcelSheet=.\\TestData\\TestData2.xlsx
